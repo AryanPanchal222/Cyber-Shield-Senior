@@ -1,7 +1,7 @@
-import ReportScam from "./pages/ReportScam";
+import PoliceDashboard from "./pages/PoliceDashboard";
 
 function App() {
-  return <ReportScam />;
+  return <PoliceDashboard />;
 }
 
 export default App;
